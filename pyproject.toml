@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruler-si"
+version = "0.1.0"
+description = "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["ruler_si*"]
+
+[tool.setuptools.package-data]
+ruler_si = ["assets/*.json"]
