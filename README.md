@@ -7,12 +7,12 @@
 </p>
 <p align="center">
   <a href="https://zmli6.github.io/project/ruler-si/">🌐 Project</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/datasets/zmli/ruler-si">🤗 Dataset</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/datasets/zmli/ruler-si">🤗 Experimental Data</a> &nbsp;·&nbsp;
   <a href="#quick-start">🚀 Quick start</a> &nbsp;·&nbsp;
   <a href="#results">📊 Results</a>
 </p>
 
-**Does every change to an agent need all 150 tests?** In our Meta-Harness experiments, clearly worse revisions needed just **30 tasks** to match the full decision 95% of the time. Close calls needed **140**.
+**How many tasks does it take to tell whether an agent has improved?** Clear regressions often show up early. Small gains take more evidence to distinguish from noise.
 
 Ruler-SI plugs into your optimizer’s validation step. It stops early on clear decisions and saves tasks for closer calls. Across four optimizers and four benchmarks, this cut **evaluation tokens by 35%** in end-to-end search on both models.
 
