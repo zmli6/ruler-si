@@ -1,5 +1,7 @@
 # Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement
 
+**[Project](https://zmli6.github.io/project/ruler-si/)** · **[Hugging Face Dataset](https://huggingface.co/datasets/zmli/ruler-si)**
+
 *How can an optimizer adapt its evaluation budget to each revision while preserving decision quality?*
 
 Evaluation noise varies across models and benchmarks. Even within the same setting, validation decisions stabilize at different rates. In our Meta-Harness analysis, decisions on clearly worse candidates agree with the full-budget decision 95% of the time after just 30 of 150 tasks. Near-neutral candidates require 140 tasks to reach the same level of agreement.
