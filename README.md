@@ -7,6 +7,7 @@
 </p>
 <p align="center">
   <a href="https://zmli6.github.io/project/ruler-si/">🌐 Project</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.43788">📄 Paper</a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/datasets/zmli/ruler-si">🤗 Experimental Data</a> &nbsp;·&nbsp;
   <a href="#quick-start">🚀 Quick start</a> &nbsp;·&nbsp;
   <a href="#results">📊 Results</a>
@@ -222,7 +223,16 @@ python -m pytest -q
 ## Citation
 
 ```bibtex
-@misc{rulersi,
-  title = {{Ruler-SI}: Noise-Calibrated Adaptive Validation for Agent Self-Improvement}
+@misc{li2026rulersinoisecalibratedadaptivevalidation,
+  title = {{Ruler-SI}: Noise-Calibrated Adaptive Validation
+           for Agent Self-Improvement},
+  author = {Li, Ziming and Huang, Jiatan and Guo, Xiaoguang and
+            Wu, Xiao-ming and Wang, Zehong and Ye, Yanfang and
+            Zhang, Chuxu},
+  year = {2026},
+  eprint = {2612.43788},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2612.43788}
 }
 ```
