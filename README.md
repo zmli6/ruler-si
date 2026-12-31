@@ -220,19 +220,3 @@ python -m pytest -q
 
 </details>
 
-## Citation
-
-```bibtex
-@misc{li2026rulersinoisecalibratedadaptivevalidation,
-  title = {{Ruler-SI}: Noise-Calibrated Adaptive Validation
-           for Agent Self-Improvement},
-  author = {Li, Ziming and Huang, Jiatan and Guo, Xiaoguang and
-            Wu, Xiao-ming and Wang, Zehong and Ye, Yanfang and
-            Zhang, Chuxu},
-  year = {2026},
-  eprint = {2612.43788},
-  archivePrefix = {arXiv},
-  primaryClass = {cs.LG},
-  url = {https://arxiv.org/abs/2612.43788}
-}
-```
